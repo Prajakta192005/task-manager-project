@@ -100,7 +100,11 @@ Required fields
 Email format validation
 Password strength validation
 
+<img width="1417" height="751" alt="Screenshot 2025-12-18 131447" src="https://github.com/user-attachments/assets/2daf6c2e-7b1d-4610-bfa6-404714aa1a88" />
 
+<img width="876" height="581" alt="Screenshot 2025-12-18 131456" src="https://github.com/user-attachments/assets/8d4aef76-ea84-443e-af81-7c1c7fda2335" />
+<img width="739" height="583" alt="Screenshot 2025-12-18 131413" src="https://github.com/user-attachments/assets/efe724a1-2370-456b-8c5f-ce192ff3aff3" />
+<img width="748" height="805" alt="Screenshot 2025-12-18 131842" src="https://github.com/user-attachments/assets/3018878c-7268-49b2-9cbf-fd69c34d075b" />
 
 👩‍💻 Author
 
